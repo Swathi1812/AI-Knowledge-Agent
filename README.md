@@ -21,7 +21,7 @@ Technologies:
 
 - PyMuPDF
 - Pandas
-
+---
 # 2. Intelligent Document Chunking
 
 Large documents are divided into smaller context-preserving chunks using:
@@ -233,7 +233,7 @@ json
 }
 
 Memory is injected into the RAG prompt to personalize responses.
-
+---
 # 10. Project Structure
 knowledge-agent/
 
@@ -270,7 +270,7 @@ knowledge-agent/
 ├── requirements.txt
 │
 └── README.md
-
+---
 # 11. Evaluation
 
 The system includes automated RAG evaluation.
@@ -293,7 +293,7 @@ Expected behavior:
 I couldn't find this information in the uploaded documents.
 
 This evaluates the system's ability to avoid hallucination.
-
+---
 # 12. Technologies Used
 Component	                  Technology
 Backend	                    FastAPI
@@ -305,7 +305,7 @@ Database	                  SQLite
 Document Processing	        PyMuPDF
 Chunking	                  LangChain RecursiveCharacterTextSplitter
 Programming Language	      Python
-
+---
 # 13. Future Improvements
 Add RAGAS based evaluation metrics
 Add conversational history
