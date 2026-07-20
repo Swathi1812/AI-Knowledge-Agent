@@ -309,8 +309,13 @@ Programming Language	      Python
 ```
 ---
 # 13. Running the API
+Shell
 ```
 uvicorn app.main:app --reload
+```
+Browser: 
+```
+http://127.0.0.1:8000/docs
 ```
 # 14. Future Improvements
 Add RAGAS based evaluation metrics
