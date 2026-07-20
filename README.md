@@ -295,6 +295,7 @@ Expected behavior:
 This evaluates the system's ability to avoid hallucination.
 ---
 # 12. Technologies Used
+```
 Component	                  Technology
 Backend	                    FastAPI
 LLM	                        Ollama Gemma3
@@ -305,6 +306,7 @@ Database	                  SQLite
 Document Processing	        PyMuPDF
 Chunking	                  LangChain RecursiveCharacterTextSplitter
 Programming Language	      Python
+```
 ---
 # 13. Future Improvements
 Add RAGAS based evaluation metrics
