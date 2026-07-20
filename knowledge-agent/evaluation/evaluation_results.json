@@ -2,7 +2,7 @@
     {
         "id": 1,
         "question": "What is Kubernetes?",
-        "answer": "Kubernetes is a container orchestration technology used to orchestrate the deployment and management of 100s and 1000s of containers in a clustered environment.",
+        "answer": "Kubernetes is a container orchestration technology used to orchestrate the deployment and management of 100s and 1000s of containers in a clustered environment. It is arguably the most popular and provides options to customize deployments and supports deployment of complex architectures. Kubernetes is now supported on all public cloud service providers like GCP, Azure and AWS.",
         "sources": [
             "kubernetes.pdf (Chunk 53)",
             "kubernetes.pdf (Chunk 50)",
@@ -12,7 +12,7 @@
     {
         "id": 2,
         "question": "What is a Kubernetes pod?",
-        "answer": "A POD is the smallest object that you can create in kubernetes. A POD is a single instance of an application.",
+        "answer": "A POD is the smallest object, that you can create in kubernetes. A POD is a single instance of an application.",
         "sources": [
             "kubernetes.pdf (Chunk 88)",
             "kubernetes.pdf (Chunk 87)",
@@ -22,7 +22,7 @@
     {
         "id": 3,
         "question": "What is kubectl used for?",
-        "answer": "The kubectl run command is used to deploy an application on the cluster. The kube control tool (kubectl) is used to deploy and manage applications on a kubernetes cluster, to get cluster information, get the status of nodes in the cluster and many other things.",
+        "answer": "The kube control tool or kubectl is used to deploy and manage applications on a Kubernetes cluster, to get cluster information, get the status of nodes in the cluster and many other things.",
         "sources": [
             "kubernetes.pdf (Chunk 68)",
             "kubernetes.pdf (Chunk 67)",
@@ -31,12 +31,12 @@
     },
     {
         "id": 4,
-        "question": "How are Kubernetes applications deployed?",
-        "answer": "Kubernetes does not deploy containers directly on the worker nodes. The containers are encapsulated into a Kubernetes object known as PODs. A POD is a single instance of an application.",
+        "question": "How are applications deployed in Kubernetes?",
+        "answer": "Multiple such PODs are deployed using Replication Controllers or Replica Sets. And then comes Deployment which is a kubernetes object that comes higher in the hierarchy. The deployment provides us with capabilities to upgrade the underlying instances seamlessly using rolling updates, undo changes, and pause and resume changes to deployments",
         "sources": [
+            "kubernetes.pdf (Chunk 174)",
             "kubernetes.pdf (Chunk 175)",
-            "kubernetes.pdf (Chunk 263)",
-            "kubernetes.pdf (Chunk 87)"
+            "kubernetes.pdf (Chunk 227)"
         ]
     },
     {
@@ -62,7 +62,7 @@
     {
         "id": 7,
         "question": "What are IAM policies?",
-        "answer": "IAM policies enable you to securely control access to AWS services and resources for your AWS users, groups, and roles. You can create and manage fine-grained access controls with permissions, specify who can access which services and resources, and under which conditions.",
+        "answer": "IAM policies enable you to securely control access to AWS services and resources for your AWS users, groups, and roles. Using IAM, you can create and manage fine-grained access controls with permissions, specify who can access which services and resources, and under which conditions.",
         "sources": [
             "aws.pdf (Chunk 634)",
             "aws.pdf (Chunk 804)",
@@ -72,7 +72,7 @@
     {
         "id": 8,
         "question": "How does IAM control access to AWS resources?",
-        "answer": "Using IAM, you can create and manage fine-grained access controls with permissions, specify who can access which services and resources, and under which conditions.",
+        "answer": "IAM enables you to securely control access to AWS services and resources for your AWS users, groups, and roles. Using IAM, you can create and manage fine- grained access controls with permissions, specify who can access which services and resources, and under which conditions.",
         "sources": [
             "aws.pdf (Chunk 800)",
             "aws.pdf (Chunk 307)",
@@ -81,22 +81,22 @@
     },
     {
         "id": 9,
-        "question": "What is Amazon ECR?",
-        "answer": "Amazon Elastic Container Registry (Amazon ECR) is a fully managed Docker container registry that makes it easy for developers to store, manage, and deploy Docker container images. It eliminates the need to operate your own container repositories or worry about scaling the underlying infrastructure. Amazon ECR hosts your images in a highly available and scalable architecture.",
+        "question": "What is Amazon Elastic Container Registry (ECR)?",
+        "answer": "Amazon ECR is a fully managed Docker container registry that makes it easy for developers to store, manage, and deploy Docker container images.",
         "sources": [
-            "aws.pdf (Chunk 306)",
             "aws.pdf (Chunk 305)",
+            "aws.pdf (Chunk 306)",
             "aws.pdf (Chunk 308)"
         ]
     },
     {
         "id": 10,
-        "question": "How does AWS provide resource-level control?",
-        "answer": "You can access the underlying resources at any time.",
+        "question": "How does AWS provide resource-level access control?",
+        "answer": "Using IAM, you can create and manage fine- grained access controls with permissions, specify who can access which services and resources, and under which conditions. When you create a resource share, you select the resources to share, choose an AWS RAM managed permission per resource type, and specify whom you want to have access to the resources.",
         "sources": [
-            "aws.pdf (Chunk 117)",
-            "aws.pdf (Chunk 599)",
-            "aws.pdf (Chunk 277)"
+            "aws.pdf (Chunk 800)",
+            "aws.pdf (Chunk 815)",
+            "aws.pdf (Chunk 635)"
         ]
     },
     {
@@ -111,7 +111,7 @@
     },
     {
         "id": 12,
-        "question": "What cloud platforms has Swathi used?",
+        "question": "Which cloud platforms has Swathi used?",
         "answer": "I couldn't find this information in the uploaded documents.",
         "sources": [
             "Swathi Mithanthaya Resume.pdf (Chunk 3)",
@@ -121,18 +121,18 @@
     },
     {
         "id": 13,
-        "question": "What machine learning frameworks does Swathi know?",
-        "answer": "I couldn't find this information in the uploaded documents.",
+        "question": "What machine learning frameworks are mentioned in Swathi's resume?",
+        "answer": "TensorFlow, PyTorch, MxNet, Chainer, Keras, Caffe, Caffe2, and Microsoft Cognitive Toolkit.",
         "sources": [
             "Swathi Mithanthaya Resume.pdf (Chunk 3)",
             "aws.pdf (Chunk 549)",
-            "aws.pdf (Chunk 449)"
+            "aws.pdf (Chunk 538)"
         ]
     },
     {
         "id": 14,
         "question": "What was Swathi's role at VMware?",
-        "answer": "Technical Support Engineer | VMware Software Pvt. Ltd. (Broadcom) \n\u2022 Managed enterprise-scale virtualized environments, ensuring compute-level stability for global clients. \n\u2022 Diagnosed and resolved critical performance bottlenecks across ESXi hosts and vCenter, maintaining high system availability. \n\u2022 Utilized advanced logging and monitoring tools to perform root-cause analysis on infrastructure failures.",
+        "answer": "Technical Support Engineer | VMware Software Pvt. Ltd. (Broadcom) \nJuly 2022 \u2013 February 2024 \n\u2022 Managed enterprise-scale virtualized environments, ensuring compute-level stability for global clients. \n\u2022 Diagnosed and resolved critical performance bottlenecks across ESXi hosts and vCenter, maintaining high system availability. \n\u2022 Utilized advanced logging and monitoring tools to perform root-cause analysis on infrastructure failures.",
         "sources": [
             "Swathi Mithanthaya Resume.pdf (Chunk 3)",
             "Swathi Mithanthaya Resume.pdf (Chunk 0)",
@@ -141,17 +141,17 @@
     },
     {
         "id": 15,
-        "question": "What cloud ML performance evaluation project did Swathi work on?",
-        "answer": "System-Level Evaluation of CNN Training Pipelines on Cloud ML Platforms",
+        "question": "What cloud machine learning evaluation project did Swathi perform?",
+        "answer": "\"System-Level Performance Evaluation of Cloud-Based Deep Learning Training Using AWS SageMaker\"",
         "sources": [
             "Swathi Mithanthaya Resume.pdf (Chunk 3)",
-            "Swathi Mithanthaya Resume.pdf (Chunk 5)",
-            "Swathi Mithanthaya Resume.pdf (Chunk 8)"
+            "Swathi Mithanthaya Resume.pdf (Chunk 8)",
+            "Swathi Mithanthaya Resume.pdf (Chunk 7)"
         ]
     },
     {
         "id": 16,
-        "question": "What programming languages are mentioned in Swathi's resume?",
+        "question": "Which programming languages are listed in Swathi's resume?",
         "answer": "I couldn't find this information in the uploaded documents.",
         "sources": [
             "Swathi Mithanthaya Resume.pdf (Chunk 3)",
@@ -161,28 +161,28 @@
     },
     {
         "id": 17,
-        "question": "What tools are mentioned for data analysis and machine learning?",
-        "answer": "You can analyze your data by running ad hoc or scheduled queries using the built-in SQL query engine, or perform more complex analytics and machine learning inference. Developers, data scientists, and analysts can work across databases, data warehouses, and data lakes to build reporting and dashboarding applications, perform near real-time analytics, share and collaborate on data, and build and train machine learning (ML) models. You can also feed the data into machine learning (ML) models that improve advanced technologies, such as autonomous driving and advanced driver assistance systems (ADAS). AWS IoT Greengrass seamlessly extends AWS to devices so they can act locally on the data they generate, while still using the cloud for management, analytics, and durable storage.",
+        "question": "Which data analysis tools are mentioned in Swathi's resume?",
+        "answer": "I couldn't find this information in the uploaded documents.",
         "sources": [
-            "aws.pdf (Chunk 410)",
-            "aws.pdf (Chunk 160)",
-            "aws.pdf (Chunk 434)"
+            "Swathi Mithanthaya Resume.pdf (Chunk 3)",
+            "aws.pdf (Chunk 158)",
+            "aws.pdf (Chunk 160)"
         ]
     },
     {
         "id": 18,
-        "question": "What research work has Swathi performed?",
-        "answer": "I couldn't find this information in the uploaded documents.",
+        "question": "What research area is Swathi pursuing?",
+        "answer": "Interested in developing scalable AI systems for real-world applications such as data extraction, classification, and intelligent search.",
         "sources": [
             "Swathi Mithanthaya Resume.pdf (Chunk 3)",
-            "aws.pdf (Chunk 160)",
-            "aws.pdf (Chunk 170)"
+            "aws.pdf (Chunk 745)",
+            "Swathi Mithanthaya Resume.pdf (Chunk 1)"
         ]
     },
     {
         "id": 19,
-        "question": "Which technologies are used for cloud-based deep learning evaluation?",
-        "answer": "Model Performance Evaluation.",
+        "question": "Which cloud technologies were used for deep learning evaluation?",
+        "answer": "AWS (SageMaker), GCP (Vertex AI), Microsoft Azure.",
         "sources": [
             "Swathi Mithanthaya Resume.pdf (Chunk 8)",
             "Swathi Mithanthaya Resume.pdf (Chunk 2)",
@@ -191,52 +191,12 @@
     },
     {
         "id": 20,
-        "question": "What technical skills are listed in Swathi's resume?",
-        "answer": "Kaldi Toolkit, NumPy, Pandas, Monitoring & Logging Tools, Python, C, SQL, AWS (SageMaker), GCP (Vertex AI), Microsoft Azure, vSphere (ESXi, vCenter), VM Lifecycle Management, TensorFlow, Keras, CNNs, Deep Learning Pipelines.",
-        "sources": [
-            "Swathi Mithanthaya Resume.pdf (Chunk 3)",
-            "Swathi Mithanthaya Resume.pdf (Chunk 2)",
-            "Swathi Mithanthaya Resume.pdf (Chunk 0)"
-        ]
-    },
-    {
-        "id": 20,
-        "question": "What technical skills are listed in Swathi's resume?",
-        "answer": "Model Performance Evaluation, Kaldi Toolkit, NumPy, Pandas, Monitoring & Logging Tools, Python, C, SQL, AWS (SageMaker), GCP (Vertex AI), Microsoft Azure, vSphere (ESXi, vCenter), VM Lifecycle Management, TensorFlow, Keras, CNNs, Deep Learning Pipelines, Cloud & Virtualization, Systems & Infrastructure, Resource Optimization, Linux/Ubuntu.",
-        "sources": [
-            "Swathi Mithanthaya Resume.pdf (Chunk 3)",
-            "Swathi Mithanthaya Resume.pdf (Chunk 2)",
-            "Swathi Mithanthaya Resume.pdf (Chunk 0)"
-        ]
-    },
-    {
-        "id": 21,
-        "question": "Who is the CEO of Microsoft?",
+        "question": "What is the capital city of France?",
         "answer": "I couldn't find this information in the uploaded documents.",
         "sources": [
-            "aws.pdf (Chunk 65)",
-            "aws.pdf (Chunk 63)",
-            "Swathi Mithanthaya Resume.pdf (Chunk 2)"
-        ]
-    },
-    {
-        "id": 22,
-        "question": "What is the capital city of Japan?",
-        "answer": "I couldn't find this information in the uploaded documents.",
-        "sources": [
-            "kubernetes.pdf (Chunk 212)",
-            "kubernetes.pdf (Chunk 15)",
-            "kubernetes.pdf (Chunk 84)"
-        ]
-    },
-    {
-        "id": 23,
-        "question": "Explain quantum computing algorithms in detail.",
-        "answer": "I couldn't find this information in the uploaded documents.",
-        "sources": [
-            "aws.pdf (Chunk 745)",
-            "aws.pdf (Chunk 746)",
-            "aws.pdf (Chunk 744)"
+            "aws.pdf (Chunk 716)",
+            "kubernetes.pdf (Chunk 284)",
+            "kubernetes.pdf (Chunk 66)"
         ]
     }
 ]
