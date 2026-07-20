@@ -313,7 +313,7 @@ Shell
 ```
 uvicorn app.main:app --reload
 ```
-Browser: 
+Browser (Swagger): 
 ```
 http://127.0.0.1:8000/docs
 ```
