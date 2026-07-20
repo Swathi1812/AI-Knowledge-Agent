@@ -1,0 +1,98 @@
+[
+    {
+        "id": 1,
+        "question": "What is Kubernetes?"
+    },
+    {
+        "id": 2,
+        "question": "What is a Kubernetes pod?"
+    },
+    {
+        "id": 3,
+        "question": "What is kubectl used for?"
+    },
+    {
+        "id": 4,
+        "question": "How are Kubernetes applications deployed?"
+    },
+    {
+        "id": 5,
+        "question": "What is the purpose of Kubernetes YAML files?"
+    },
+    {
+        "id": 6,
+        "question": "What is AWS Identity and Access Management (IAM)?"
+    },
+    {
+        "id": 7,
+        "question": "What are IAM policies?"
+    },
+    {
+        "id": 8,
+        "question": "How does IAM control access to AWS resources?"
+    },
+    {
+        "id": 9,
+        "question": "What is Amazon ECR?"
+    },
+    {
+        "id": 10,
+        "question": "How does AWS provide resource-level control?"
+    },
+    {
+        "id": 11,
+        "question": "What projects has Swathi worked on?"
+    },
+    {
+        "id": 12,
+        "question": "What cloud platforms has Swathi used?"
+    },
+    {
+        "id": 13,
+        "question": "What machine learning frameworks does Swathi know?"
+    },
+    {
+        "id": 14,
+        "question": "What was Swathi's role at VMware?"
+    },
+    {
+        "id": 15,
+        "question": "What cloud ML performance evaluation project did Swathi work on?"
+    },
+    {
+        "id": 16,
+        "question": "What programming languages are mentioned in Swathi's resume?"
+    },
+    {
+        "id": 17,
+        "question": "What tools are mentioned for data analysis and machine learning?"
+    },
+    {
+        "id": 18,
+        "question": "What research work has Swathi performed?"
+    },
+    {
+        "id": 19,
+        "question": "Which technologies are used for cloud-based deep learning evaluation?"
+    },
+    {
+        "id": 20,
+        "question": "What technical skills are listed in Swathi's resume?"
+    },
+    {
+        "id": 20,
+        "question": "What technical skills are listed in Swathi's resume?"
+    },
+    {
+        "id": 21,
+        "question": "Who is the CEO of Microsoft?"
+    },
+    {
+        "id": 22,
+        "question": "What is the capital city of Japan?"
+    },
+    {
+        "id": 23,
+        "question": "Explain quantum computing algorithms in detail."
+    }
+]
