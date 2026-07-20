@@ -1,98 +1,122 @@
 [
     {
         "id": 1,
-        "question": "What is Kubernetes?"
+        "question": "What is Kubernetes?",
+        "expected_source": "kubernetes.pdf",
+        "expected_answer": "Kubernetes is a container orchestration platform used to deploy, manage, and scale containerized applications."
     },
     {
         "id": 2,
-        "question": "What is a Kubernetes pod?"
+        "question": "What is a Kubernetes pod?",
+        "expected_source": "kubernetes.pdf",
+        "expected_answer": "A pod is the smallest deployable unit in Kubernetes and can contain one or more containers."
     },
     {
         "id": 3,
-        "question": "What is kubectl used for?"
+        "question": "What is kubectl used for?",
+        "expected_source": "kubernetes.pdf",
+        "expected_answer": "kubectl is the command-line tool used to create, manage, and monitor Kubernetes resources."
     },
     {
         "id": 4,
-        "question": "How are Kubernetes applications deployed?"
+        "question": "How are applications deployed in Kubernetes?",
+        "expected_source": "kubernetes.pdf",
+        "expected_answer": "Applications are deployed using Deployments, Pods, and YAML configuration files."
     },
     {
         "id": 5,
-        "question": "What is the purpose of Kubernetes YAML files?"
+        "question": "What is the purpose of Kubernetes YAML files?",
+        "expected_source": "kubernetes.pdf",
+        "expected_answer": "YAML files define the desired configuration of Kubernetes resources such as Pods and Deployments."
     },
     {
         "id": 6,
-        "question": "What is AWS Identity and Access Management (IAM)?"
+        "question": "What is AWS Identity and Access Management (IAM)?",
+        "expected_source": "aws.pdf",
+        "expected_answer": "AWS IAM enables secure control of access to AWS services and resources using users, groups, roles, and permissions."
     },
     {
         "id": 7,
-        "question": "What are IAM policies?"
+        "question": "What are IAM policies?",
+        "expected_source": "aws.pdf",
+        "expected_answer": "IAM policies define permissions that specify which AWS resources users or roles can access."
     },
     {
         "id": 8,
-        "question": "How does IAM control access to AWS resources?"
+        "question": "How does IAM control access to AWS resources?",
+        "expected_source": "aws.pdf",
+        "expected_answer": "IAM controls access through users, groups, roles, and policies that grant specific permissions."
     },
     {
         "id": 9,
-        "question": "What is Amazon ECR?"
+        "question": "What is Amazon Elastic Container Registry (ECR)?",
+        "expected_source": "aws.pdf",
+        "expected_answer": "Amazon ECR is a fully managed container image registry used to store and manage Docker container images."
     },
     {
         "id": 10,
-        "question": "How does AWS provide resource-level control?"
+        "question": "How does AWS provide resource-level access control?",
+        "expected_source": "aws.pdf",
+        "expected_answer": "AWS provides resource-level access control using IAM policies attached to users, groups, and roles."
     },
     {
         "id": 11,
-        "question": "What projects has Swathi worked on?"
+        "question": "What projects has Swathi worked on?",
+        "expected_source": "Swathi Mithanthaya Resume.pdf",
+        "expected_answer": "Swathi worked on cloud-based CNN training performance evaluation using AWS SageMaker and GCP Vertex AI."
     },
     {
         "id": 12,
-        "question": "What cloud platforms has Swathi used?"
+        "question": "Which cloud platforms has Swathi used?",
+        "expected_source": "Swathi Mithanthaya Resume.pdf",
+        "expected_answer": "Swathi has worked with AWS SageMaker and Google Cloud Vertex AI."
     },
     {
         "id": 13,
-        "question": "What machine learning frameworks does Swathi know?"
+        "question": "What machine learning frameworks are mentioned in Swathi's resume?",
+        "expected_source": "Swathi Mithanthaya Resume.pdf",
+        "expected_answer": "The resume mentions TensorFlow and PyTorch."
     },
     {
         "id": 14,
-        "question": "What was Swathi's role at VMware?"
+        "question": "What was Swathi's role at VMware?",
+        "expected_source": "Swathi Mithanthaya Resume.pdf",
+        "expected_answer": "Swathi worked as a Technical Support Engineer at VMware Software Pvt. Ltd."
     },
     {
         "id": 15,
-        "question": "What cloud ML performance evaluation project did Swathi work on?"
+        "question": "What cloud machine learning evaluation project did Swathi perform?",
+        "expected_source": "Swathi Mithanthaya Resume.pdf",
+        "expected_answer": "Swathi evaluated CNN training performance, execution time, and cloud costs on AWS SageMaker and GCP Vertex AI."
     },
     {
         "id": 16,
-        "question": "What programming languages are mentioned in Swathi's resume?"
+        "question": "Which programming languages are listed in Swathi's resume?",
+        "expected_source": "Swathi Mithanthaya Resume.pdf",
+        "expected_answer": "Python, C, and SQL are listed."
     },
     {
         "id": 17,
-        "question": "What tools are mentioned for data analysis and machine learning?"
+        "question": "Which data analysis tools are mentioned in Swathi's resume?",
+        "expected_source": "Swathi Mithanthaya Resume.pdf",
+        "expected_answer": "The resume mentions NumPy, Pandas, Python, Kaldi Toolkit, and Monitoring & Logging Tools."
     },
     {
         "id": 18,
-        "question": "What research work has Swathi performed?"
+        "question": "What research area is Swathi pursuing?",
+        "expected_source": "Swathi Mithanthaya Resume.pdf",
+        "expected_answer": "Swathi is pursuing M.Tech research in Computer Science with work related to cloud computing and machine learning."
     },
     {
         "id": 19,
-        "question": "Which technologies are used for cloud-based deep learning evaluation?"
+        "question": "Which cloud technologies were used for deep learning evaluation?",
+        "expected_source": "Swathi Mithanthaya Resume.pdf",
+        "expected_answer": "AWS SageMaker and Google Cloud Vertex AI were used for cloud-based deep learning evaluation."
     },
     {
         "id": 20,
-        "question": "What technical skills are listed in Swathi's resume?"
-    },
-    {
-        "id": 20,
-        "question": "What technical skills are listed in Swathi's resume?"
-    },
-    {
-        "id": 21,
-        "question": "Who is the CEO of Microsoft?"
-    },
-    {
-        "id": 22,
-        "question": "What is the capital city of Japan?"
-    },
-    {
-        "id": 23,
-        "question": "Explain quantum computing algorithms in detail."
+        "question": "What is the capital city of France?",
+        "expected_source": "Not Found",
+        "expected_answer": "I couldn't find this information in the uploaded documents."
     }
 ]
