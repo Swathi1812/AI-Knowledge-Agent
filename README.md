@@ -308,7 +308,11 @@ Chunking	                  LangChain RecursiveCharacterTextSplitter
 Programming Language	      Python
 ```
 ---
-# 13. Future Improvements
+# 13. Running the API
+```
+uvicorn app.main:app --reload
+```
+# 14. Future Improvements
 Add RAGAS based evaluation metrics
 Add conversational history
 Add streaming LLM responses
@@ -316,7 +320,7 @@ Add authentication and authorization
 Containerize using Docker
 Deploy on cloud infrastructure
 
-# 14. Author
+# 15. Author
 
 Swathi Mithanthaya
 
