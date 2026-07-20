@@ -78,7 +78,7 @@ The system performs similarity search using vector embeddings.
 
 Pipeline:
 
-
+```
 User Query
 |
 v
@@ -90,7 +90,7 @@ ChromaDB Similarity Search
 v
 Top-N Candidate Chunks
 
-
+```
 Instead of exact keyword matching, the system retrieves documents based on semantic similarity.
 
 ---
@@ -107,7 +107,7 @@ cross-encoder/ms-marco-MiniLM-L-6-v2
 
 Reranking pipeline:
 
-
+```
 Initial Retrieval
 |
 v
@@ -121,7 +121,7 @@ Top-k Relevant Chunks
 |
 v
 LLM Context
-
+```
 
 The reranker compares:
 
@@ -136,7 +136,7 @@ and assigns relevance scores before selecting the final context passed to the LL
 # 7. Retrieval-Augmented Generation (RAG)
 
 The complete RAG workflow:
-
+```
              Documents
                  |
                  v
@@ -152,25 +152,23 @@ The complete RAG workflow:
             ChromaDB
                  |
                  |
-
-User Question --------+
-|
-v
-Semantic Similarity Search
-|
-v
-CrossEncoder Reranking
-|
-v
-Relevant Context
-|
-v
-Gemma3 LLM
-|
-v
-Answer + Source Citations
-
-
+            User Question 
+                 |
+                 v
+        Semantic similarity search
+                 |
+                 v
+            CrossEncoder Reranking
+                 |
+                 v
+           Relevant Context
+                 |
+                 v
+              Gemma3
+                 |
+                 v
+          Answer +Source citation
+```
 The LLM generates answers only using retrieved document context.
 
 If information is unavailable:
@@ -223,7 +221,7 @@ Stored information:
 
 Example:
 
-json
+```json
 {
     "user_id": "user1",
     "preferences": {
@@ -231,12 +229,13 @@ json
         "cloud_provider": "AWS"
     }
 }
+```
 
 Memory is injected into the RAG prompt to personalize responses.
 ---
 # 10. Project Structure
 knowledge-agent/
-
+```
 │
 ├── app/
 │   │
@@ -270,6 +269,7 @@ knowledge-agent/
 ├── requirements.txt
 │
 └── README.md
+```
 ---
 # 11. Evaluation
 
@@ -286,11 +286,11 @@ Example:
 
 Question:
 
-Who is the CEO of Microsoft?
+```Who is the CEO of Microsoft?```
 
 Expected behavior:
 
-I couldn't find this information in the uploaded documents.
+```I couldn't find this information in the uploaded documents.```
 
 This evaluates the system's ability to avoid hallucination.
 ---
